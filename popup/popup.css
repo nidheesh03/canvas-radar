@@ -1,0 +1,6 @@
+body{width:380px;max-height:560px;overflow-y:auto}
+header{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:2px solid var(--ink)}
+main{padding:0 14px 14px}
+.row{display:block;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.row b{display:block;overflow-wrap:anywhere}
+p{margin:14px 0}

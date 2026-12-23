@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>Canvas Radar settings</title><link rel="stylesheet" href="../shared/theme.css"><link rel="stylesheet" href="options.css">
+<h1>Canvas Radar</h1>
+<section><h2>Canvas connection</h2><label for="origin">Enter your school’s Canvas URL</label><p class="muted">Copy it from your browser while on Canvas.</p>
+<input id="origin" aria-label="Canvas URL" placeholder="canvas.illinois.edu"> <button id="connect">Connect</button><p id="status" role="status"></p>
+</section>
+<section><h2>Reminders</h2>
+<label><input type="checkbox" id="notify"> Notifications on</label>
+<label><input type="checkbox" id="t48"> 48 hours before</label>
+<label><input type="checkbox" id="t24"> 24 hours before</label>
+<label><input type="checkbox" id="t3"> 3 hours before</label>
+<label>Quiet from <input type="time" id="quietStart"></label>
+<label>Quiet until <input type="time" id="quietEnd"></label>
+<label>Badge counts the next <select id="badgeHours"><option value="24">24 hours</option><option value="48">48 hours</option><option value="72">72 hours</option></select></label>
+</section>
+<section><h2>Your data</h2><p class="muted">All data stays in your browser. The extension only talks to your school’s Canvas site, using your existing login. No accounts, no tracking, no data collection.</p>
+<button id="clear">Clear all local data</button></section>
+<script type="module" src="options.js"></script>
